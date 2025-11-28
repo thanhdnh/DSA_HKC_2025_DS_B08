@@ -1,0 +1,14 @@
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/bin/Debug/net9.0/B08
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/bin/Debug/net9.0/B08.deps.json
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/bin/Debug/net9.0/B08.runtimeconfig.json
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/bin/Debug/net9.0/B08.dll
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/bin/Debug/net9.0/B08.pdb
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/obj/Debug/net9.0/B08.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/obj/Debug/net9.0/B08.AssemblyInfoInputs.cache
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/obj/Debug/net9.0/B08.AssemblyInfo.cs
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/obj/Debug/net9.0/B08.csproj.CoreCompileInputs.cache
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/obj/Debug/net9.0/B08.dll
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/obj/Debug/net9.0/refint/B08.dll
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/obj/Debug/net9.0/B08.pdb
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/obj/Debug/net9.0/B08.genruntimeconfig.cache
+/Users/hoangthanh/DSA_2025_HKC/DS/B08/obj/Debug/net9.0/ref/B08.dll
